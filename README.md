@@ -37,7 +37,7 @@ openfin8 kernel.
 | Consent journey | Start, authorize (hosted screen at the provider bank), callback, active connection |
 | Consented data | Account list + detail, transactions - delegated reads |
 | Consent review | Dashboard of active grants + revocation |
-| Admin | Instance overview + recipient-side administration (RFW pages) |
+| Admin | Instance overview + recipient-side administration (SDUI pages) |
 
 ## Development
 

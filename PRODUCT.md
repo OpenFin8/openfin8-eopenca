@@ -33,7 +33,7 @@ graph TD
   bank), callback, active connection
 - **Consented data** - account list + detail, transactions
 - **Consent review** - the dashboard of active grants + revocation
-- **Admin** - instance overview + recipient-side administration (RFW
+- **Admin** - instance overview + recipient-side administration (SDUI
   pages in the platform dashboard)
 
 ## The recipient plane
